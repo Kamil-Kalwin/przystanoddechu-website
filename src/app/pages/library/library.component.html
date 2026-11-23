@@ -1,0 +1,18 @@
+<div class="page">
+    <div class="part">
+        <h2> Biblioteka</h2>
+
+        <div class="library">
+            @for (article of Library; track $index) {
+                <div class="card" [routerLink]="'/biblioteka/'+article.path">
+                    <img [src]="'assets/images/'+article.image">
+                    <div class="info">
+                        <p>{{article.date}}</p>
+                        <p>{{article.category}}</p>
+                    </div>
+                    <h3>{{article.title}}</h3>
+                </div>
+            }
+        </div>
+    </div>
+</div>

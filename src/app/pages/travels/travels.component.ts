@@ -1,5 +1,5 @@
-import { Component } from '@angular/core';
-import { Travels } from '@core/config/travels';
+import { Component, inject } from '@angular/core';
+import { ConfigService } from '@features/services/config.service';
 
 @Component({
     selector: 'page-travels',
@@ -8,5 +8,6 @@ import { Travels } from '@core/config/travels';
     imports: [],
 })
 export class TravelsPage {
-    readonly Travels = Travels;
+    private configService = inject(ConfigService);
+    readonly Travels = this.configService.travels();
 }

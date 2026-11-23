@@ -26,7 +26,7 @@
 .right {
     display: flex;
     color: var(--color-secondary-300);
-    >a {
+    >.option {
         display: block;
         cursor: pointer;
         padding: 20px;
@@ -35,6 +35,95 @@
         color: var(--text-color);
         &:hover {
             color: var(--color-accent-500);
+        }
+    }
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    z-index: 10;
+
+    span {
+        display: block;
+        width: 28px;
+        height: 3px;
+        background: currentColor;
+        border-radius: 3px;
+        transition: 0.3s ease;
+    }
+
+    &.active {
+        span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+
+        span:nth-child(2) {
+            opacity: 0;
+        }
+
+        span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+    }
+}
+
+.mobile-menu {
+    display: none;
+}
+
+@media (max-width: 1100px) {
+    .header {
+        .desktop-menu {
+            display: none;
+        }
+
+        .burger {
+            display: flex;
+        }
+
+        .mobile-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            padding: 0 20px;
+            background: white;
+            overflow: scroll;
+
+            max-height: 0;
+            opacity: 0;
+            visibility: hidden;
+
+            transition:
+                max-height 0.35s ease,
+                opacity 0.25s ease,
+                padding 0.35s ease,
+                visibility 0.35s;
+
+            .option {
+                padding: 10px 0;
+                border-bottom: 1px solid #eee;
+            }
+
+            &.open {
+                max-height: 300px;
+                opacity: 1;
+                visibility: visible;
+                padding-top: 15px;
+                padding-bottom: 5px;
+            }
         }
     }
 }

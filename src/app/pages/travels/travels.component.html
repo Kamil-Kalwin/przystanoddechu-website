@@ -23,7 +23,7 @@
         <div class="travels">
         @for (travel of Travels; track $index) {
             <a class="card" [href]="'podroze/'+travel.path">
-                <h3>{{travel.name}}</h3>
+                <h3>{{travel.title}}</h3>
                 <span>&#10095;&#10095;</span>
             </a>
         }

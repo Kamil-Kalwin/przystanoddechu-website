@@ -8,7 +8,8 @@ main {
 .hero {
     position: relative;
     width: 100%;
-    height: calc(100vh - 90px);
+    aspect-ratio: 16/9;
+    max-height: calc(100vh - 90px);
     background: var(--color-sage);
     overflow: hidden;
 
@@ -36,18 +37,18 @@ main {
         gap: 15px;
         border-radius: 20px;
         padding: 20px;
-        height: 600px;
         font-weight: bold;
+        max-width: 800px;
 
         h1 {
-            font-size: 90px;
+            font-size: clamp(36px, 11.25cqw, 90px);
             color: var(--color-primary);
             text-wrap: nowrap;
         }
 
         p {
             text-align: center;
-            font-size: 20px;
+            font-size: clamp(14px, 2.5cqw, 20px);
             color: var(--color-primary-dark);
         }
     }
@@ -80,6 +81,20 @@ main {
     .content {
         padding: 30px 10px;
     }
+
+    @media (max-width: 1000px) {
+        padding: 20px 10px;
+    }
+
+    @media (max-width: 500px) {
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        .content {
+            padding: 10px 0;
+        }
+    }
 }
 
 .about {
@@ -97,7 +112,6 @@ main {
             justify-content: space-between;
             
             >div {
-                font-size: 20px;
                 max-height: 350px;
                 overflow: hidden;
 
@@ -113,6 +127,7 @@ main {
                 background-color: var(--color-terracotta);
                 padding: 15px 20px;
                 border-radius: 15px;
+                margin-top: 10px;
                 color: var(--color-white);
                 border: none;
                 cursor: pointer;
@@ -131,6 +146,17 @@ main {
                 max-height: 400px;
                 height: auto;
                 clip-path: xywh(0 5px 100% 100% round 15% 0);
+            }
+        }
+
+        @media (max-width: 1100px) {
+            display: flex;
+            .image {
+                display: none;
+            }
+
+            a {
+                margin-left: auto;
             }
         }
 
@@ -169,16 +195,22 @@ main {
                 .card-title {
                     margin-bottom: 10px;
                 }
+
+                .card-text {
+                    font-size: 15px;
+                }
             }
 
             &:hover {
                 box-shadow: none;
                 .card-overlay {
+                    display: block;
                     opacity: 1;
                 }
             } 
 
             .card-overlay {
+                display: none;
                 position: absolute;
                 top: 0;
                 left: 0;
@@ -207,7 +239,6 @@ main {
                         border-radius: 10px;
                         text-decoration: none;
                         color: var(--color-white);
-                        font-size: 20px;
                     }
                 }
             }
@@ -241,8 +272,6 @@ main {
             border-right: 10px solid var(--color-primary);
 
             .card-content {
-                font-size: 20px;
-
                 display: -webkit-box;
                 -webkit-box-orient: vertical;
                 -webkit-line-clamp: 7;
@@ -315,6 +344,10 @@ main {
 
 
             }
+
+            @media (max-width: 700px) {
+                padding: 0 10px;
+            }
         }
 
         .controls {
@@ -370,7 +403,7 @@ main {
                 7px -5px 0 0 var(--color-terracotta),
                 -1px 1px 1px 1px fn.alpha(--color-terracotta, 40%);
             border-radius: 10px;
-            width: 500px;
+            max-width: 500px;
             text-decoration: none;
 
             transition: box-shadow .4s ease;
@@ -399,6 +432,17 @@ main {
                     right: 10px;
                     opacity: 1;
                 }
+            }
+        }
+
+        @media (max-width: 800px) {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            
+            .card {
+                width: 100%;
+                max-width: 100%;
             }
         }
     }

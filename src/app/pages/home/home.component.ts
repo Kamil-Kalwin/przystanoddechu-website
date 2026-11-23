@@ -1,20 +1,21 @@
-import { Component, computed, OnDestroy, OnInit, signal } from '@angular/core';
-import { ClientReviews } from '@core/config/reviews';
-import { ServicesConfigList, ServicesTypeConfigData, ServiceTypeEnum } from '@core/config/services';
-import { CarouselComponent } from '@features/carousel/carousel.component';
-import { WordCloudComponent } from '@features/word-cloud/word-cloud.component';
+import { Component, computed, inject, OnDestroy, OnInit, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { ClientReviews } from '@core/config/reviews';
+import { ServicesTypeConfigData, ServiceTypeEnum } from '@core/config/services';
+import { CarouselComponent } from '@features/carousel/carousel.component';
+import { ConfigService } from '@features/services/config.service';
 
 @Component({
     selector: 'page-home',
     templateUrl: 'home.component.html',
     styleUrl: 'home.component.scss',
     imports: [
-    WordCloudComponent, CarouselComponent,
-    RouterLink
-],
+        CarouselComponent, RouterLink
+    ],
 })
 export class HomePage implements OnInit, OnDestroy {
+    private configService = inject(ConfigService);
+
     readonly ServiceTypes = Object.entries(ServicesTypeConfigData).map((service) => ({serviceType: service[0], ...service[1]}));
  
     readonly keywords: string[] = ['Uważność', 'Oddech', 'Ruch', 'Twórczość', 'Podróże', 'Spotkania'];
@@ -83,7 +84,7 @@ export class HomePage implements OnInit, OnDestroy {
     }
 
     getServicesByType(serviceType: ServiceTypeEnum) {
-        return ServicesConfigList.filter((service) => service.serviceType == serviceType);
+        return this.configService.services().filter((service) => service.serviceType == serviceType);
     }
 
     changeReview(id: number) {

@@ -1,48 +1,40 @@
-import { Component, computed, inject, signal } from "@angular/core";
+import { Component, inject, signal } from "@angular/core";
 import { ActivatedRoute } from "@angular/router";
-import { TravelConfig, Travels } from "@core/config/travels";
-import { ImageViewerComponent } from "@features/image-viewer/image-viewer.component";
+import { TravelConfig } from "@core/config/travels";
+import { ArticelComponent } from "@features/article/article.component";
+import { ConfigService } from "@features/services/config.service";
+import { MarkdownParser, ParsedMarkdown } from "@features/services/markdown-parser.service";
 
 @Component({
     selector: 'page-travel',
     templateUrl: 'travel.component.html',
     styleUrl: 'travel.component.scss',
-    imports: [ImageViewerComponent]
+    imports: [
+        ArticelComponent
+    ]
 })
 export class TravelPage {
+    private configService = inject(ConfigService);
+    private markdownParser = inject(MarkdownParser);
     private route = inject(ActivatedRoute);
 
     currentTravel = signal<TravelConfig | undefined>(undefined);
+    markdownConfig = signal<ParsedMarkdown | null>(null);
 
     isViewerOpen = signal<boolean>(false);
     activeImageIdx = signal<number>(0);
-    viewerImages = computed(() => {
-        return this.currentTravel()?.content.map((part) => {
-            if (part.images) {
-                return part.images.map((image) => ({src: image, author: ""}));
-            }
-
-            return null;
-        })
-        .filter((part) => part != null).flat() || [];
-    })
 
     constructor() {
         this.route.paramMap.subscribe(params => {
             const url = params.get('url');
 
-            const travel = Travels.find(p => p.path === url);
+            const travel = this.configService.travels().find(p => p.path === url);
 
             this.currentTravel.set(travel);
         });
-    }
 
-    openViewer(idx: number) {
-        this.activeImageIdx.set(idx);
-        this.isViewerOpen.set(true);
-    }
-
-    close() {
-        this.isViewerOpen.set(false);
+        this.configService.getMDFile(this.currentTravel()?.content || "").subscribe((res) => {
+            this.markdownConfig.set(this.markdownParser.parse(res));
+        });
     }
 }

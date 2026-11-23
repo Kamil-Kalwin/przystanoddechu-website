@@ -1,0 +1,51 @@
+<div class="page">
+    @if (currentBlog()) {
+        <img [src]="'assets/images/'+currentBlog()?.image">
+
+        <div class="info">
+            <div><svg-icon name="user" size="20px"></svg-icon>Bernadeta</div>
+            <div><svg-icon name="clock" size="20px"></svg-icon>{{currentBlog()?.date}}</div>
+            <div>Do poczytania / {{currentBlog()?.category}}</div>
+        </div>
+
+        <h2>{{currentBlog()?.title}}</h2>
+
+        @if (markdownConfig()) {
+            <app-article [contentBlocks]="markdownConfig()?.blocks || []" [viewerImages]="markdownConfig()?.images || []"></app-article>
+        }
+
+        @if ((currentBlog()?.tags || []).length > 0) {
+            <div class="tags">
+                Tagi: 
+                @for (item of currentBlog()?.tags; track $index) {
+                    <p>{{item}}</p>
+                }
+                
+            </div>
+        }
+        
+
+        <div class="split"></div>
+
+        <div class="navigation">
+            @let prevPost = getPrevPost();
+            @let nextPost = getNextPost();
+            @if (prevPost) {
+                <div [routerLink]="'/biblioteka/' + prevPost.path" class="prev">
+                    <div><svg-icon name="long-left-arrow" size="20px"></svg-icon> Poprzedni wpis</div>
+                    <div>{{prevPost.title}}</div>
+                </div>
+            }
+
+            @if (nextPost) {
+                <div [routerLink]="'/biblioteka/' + nextPost.path" class="next">
+                    <div>Następny wpis <svg-icon name="long-right-arrow" size="20px"></svg-icon></div>
+                    <div>{{nextPost.title}}</div>
+                </div>
+            }
+        </div>
+
+        <div class="split"></div>
+    }
+    
+</div>

@@ -13,4 +13,21 @@ import { HeaderConfig } from "./header-config";
 })
 export class AppHeader {
     readonly HeaderConfigOptions = HeaderConfig;
+
+    scrollToBottom(): void {
+        window.scrollTo({
+            top: document.documentElement.scrollHeight,
+            behavior: 'smooth'
+        });
+    }
+
+    menuOpen = false;
+
+    toggleMenu(): void {
+        this.menuOpen = !this.menuOpen;
+    }
+
+    closeMenu(): void {
+        this.menuOpen = false;
+    }
 }

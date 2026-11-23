@@ -1,0 +1,103 @@
+<div class="article-content">
+    @for (block of contentBlocks(); track $index) {
+
+        @switch (block.type) {
+
+        @case ('paragraph') {
+            <p>
+            @for (part of block.content; track $index) {
+                @switch (part.type) {
+                @case ('text') {
+                    {{ part.value }}
+                }
+                @case ('bold') {
+                    <strong>{{ part.value }}</strong>
+                }
+                @case ('italic') {
+                    <em>{{ part.value }}</em>
+                }
+                @case ('link') {
+                    <a [href]="part.url" target="_blank" rel="noopener noreferrer">
+                    {{ part.value }}
+                    </a>
+                }
+                @case ('break') {
+                    <br>
+                }
+                }
+            }
+            </p>
+        }
+
+        @case ('heading') {
+            <h3>
+            @for (part of block.content; track $index) {
+                @switch (part.type) {
+                @case ('text') { {{ part.value }} }
+                @case ('bold') { <strong>{{ part.value }}</strong> }
+                @case ('italic') { <em>{{ part.value }}</em> }
+                @case ('link') {
+                    <a [href]="part.url" target="_blank" rel="noopener noreferrer">
+                    {{ part.value }}
+                    </a>
+                }
+                @case ('break') { <br> }
+                }
+            }
+            </h3>
+        }
+
+        @case ('list') {
+            <ul>
+            @for (item of block.items; track $index) {
+                <li>
+                @for (part of item; track $index) {
+                    @switch (part.type) {
+                    @case ('text') { {{ part.value }} }
+                    @case ('bold') { <strong>{{ part.value }}</strong> }
+                    @case ('italic') { <em>{{ part.value }}</em> }
+                    @case ('link') {
+                        <a [href]="part.url" target="_blank" rel="noopener noreferrer">
+                        {{ part.value }}
+                        </a>
+                    }
+                    @case ('break') { <br> }
+                    }
+                }
+                </li>
+            }
+            </ul>
+        }
+
+        @case ('imageGallery') {
+            <div class="image-gallery">
+            @for (image of block.images; track image.index) {
+                <div class="image" (click)="openImage(image.index)">
+                <img
+                    [src]="'assets/images/'+image.src"
+                    [alt]="image.author"
+                >
+                @if (image.author) {
+                    <div class="image-text">{{image.author}}</div>
+                }
+                </div>
+            }
+            </div>
+        }
+
+        @case ('video') {
+            <div class="video">
+                <iframe [src]="'https://www.youtube-nocookie.com/embed/' + block.videoId | safeUrl"
+                    title="Film z YouTube"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                ></iframe>
+            </div>
+        }
+        }
+    }
+</div>
+
+@if (isViewerOpen()) {
+    <image-viewer (onClose)="close()" [activeIdx]="activeImageIdx()" [images]="viewerImages()"></image-viewer>
+}

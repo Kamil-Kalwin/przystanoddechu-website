@@ -1,0 +1,101 @@
+[
+    {
+        "title": "Medytacja przyjemna i nieprzyjemna",
+        "path": "medytacja-przyjemna-i-nieprzyjemna",
+        "content": "library/medytacja_przyjemna_i_nieprzyjemna.md",
+        "image": "library_1.png",
+        "date": "2024-02-06",
+        "tags": ["ELBLĄG", "MEDYTACJA", "MÓZG", "OBECNOŚĆ", "ODDECH", "UWAŻNOŚĆ"],
+        "category": "Przemyślenia"
+    },
+    {
+        "title": "Coś się pomyliło...",
+        "path": "cos-sie-pomylilo",
+        "content": "library/cos_sie_pomylilo.md",
+        "image": "library_1.png",
+        "date": "2024-01-16",
+        "tags": ["INTUICJA", "MEDYTACJA", "MÓZG", "NATURA", "OBECNOŚĆ", "UWAŻNOŚĆ"],
+        "category": "Przemyślenia"
+    },
+    {
+        "title": "Sprzedaj lodówkę i jedź dookoła świata",
+        "path": "dookola-swiata",
+        "content": "library/dookola_swiata.md",
+        "image": "library_1.png",
+        "date": "2023-12-06",
+        "tags": ["OBECNOŚĆ", "UWAŻNOŚĆ"],
+        "category": "Książki"
+    },
+    {
+        "title": "Wersety Wiary w Umysł - poemat Hsin hsin ming",
+        "path": "hsin-hsin-ming",
+        "content": "library/hsin_hsin_ming.md",
+        "image": "library_1.png",
+        "date": "2023-11-15",
+        "tags": ["ELBLĄG", "MEDYTACJA", "MÓZG", "NATURA", "OBECNOŚĆ", "UWAŻNOŚĆ"],
+        "category": "Wiersze"
+    },
+    {
+        "title": "Świadomość w trudnych momentach",
+        "path": "swiadomosc-w-trudnych-momentach",
+        "content": "library/swiadomosc_w_trudnych_momentach.md",
+        "image": "library_1.png",
+        "date": "2023-09-14",
+        "tags": ["MEDYTACJA","OBECNOŚĆ","UWAŻNOŚĆ"],
+        "category": "Przemyślenia"
+    },
+    {
+        "title": "Dzień Uważności",
+        "path": "dzien-uwaznosci",
+        "content": "library/dzien_uwaznosci.md",
+        "image": "library_1.png",
+        "date": "2022-02-23",
+        "tags": [],
+        "category": "Przemyślenia"
+    },
+    {
+        "title": "Jak to się dzieje, że trening uważności zwiększa nasze poczucie dobrostanu?",
+        "path": "poczucie-dobrostanu",
+        "content": "library/poczucie_dobrostanu.md",
+        "image": "library_1.png",
+        "date": "2021-10-27",
+        "tags": [],
+        "category": "Do poczytania"
+    },
+    {
+        "title": "Małe rzeczy które czynią dzień lepszym",
+        "path": "male-rzeczy",
+        "content": "library/male_rzeczy.md",
+        "image": "library_1.png",
+        "date": "2021-10-11",
+        "tags": [],
+        "category": "Praktyka"
+    },
+    {
+        "title": "Jedzenie",
+        "path": "jedzenie",
+        "content": "library/jedzenie.md",
+        "image": "library_1.png",
+        "date": "2021-07-21",
+        "tags": [],
+        "category": "Przemyślenia"
+    },
+    {
+        "title": "Oddech Koherentny/Rezonansowy",
+        "path": "oddech-koherentny-rezonansowy",
+        "content": "library/oddech_koherentny_rezonansowy.md",
+        "image": "library_1.png",
+        "date": "2021-05-19",
+        "tags": [],
+        "category": "Praktyka"
+    },
+    {
+        "title": "Medytacja Jestem – 10 minut w którym może Być tak wiele",
+        "path": "medytacja-jestem-10-minut",
+        "content": "library/medytacja_jestem_10_minut.md",
+        "image": "library_1.png",
+        "date": "2023-09-20",
+        "tags": ["MEDYTACJA", "NATURA", "ODDECH", "UWAŻNOŚĆ"],
+        "category": "Do posłuchania"
+    }
+]

@@ -5,9 +5,38 @@
         </div>
     </div>
 
-    <div class="right">
+    <div class="right desktop-menu">
         @for (item of HeaderConfigOptions | keyvalue; track item.key) {
-            <a [routerLink]="item.value.url">{{item.value.title}}</a>
+            <a class="option" [routerLink]="item.value.url">{{item.value.title}}</a>
         }
+        <div class="option" (click)="scrollToBottom()">Kontakt</div>
+    </div>
+
+    <button
+        class="burger"
+        [class.active]="menuOpen"
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="menuOpen"
+        aria-label="Otwórz menu"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <div class="right mobile-menu" [class.open]="menuOpen">
+        @for (item of HeaderConfigOptions | keyvalue; track item.key) {
+            <a
+                class="option"
+                [routerLink]="item.value.url"
+                (click)="closeMenu()"
+            >
+                {{ item.value.title }}
+            </a>
+        }
+
+        <div class="option" (click)="scrollToBottom(); closeMenu()">
+            Kontakt
+        </div>
     </div>
 </div>

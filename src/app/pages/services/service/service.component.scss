@@ -7,49 +7,6 @@
         margin-bottom: 30px;
     }
 
-    .line {
-        display: inline;
-        white-space: pre-line;
-
-        &.new-line {
-            display: block;
-            margin-bottom: 20px;
-        }
-
-        &:has(+ p:not(.new-line)) {
-            display: inline;
-        }
-
-        & + p:not(.new-line)+ p.new-line {
-            margin-top: 20px;
-        }
-
-        
-
-        h3 {
-            padding-top: 10px;
-            font-size: 30px;
-        }
-
-        .list {
-            margin-left: 20px;
-            span {
-                margin-left: 10px;
-            }
-        }
-
-        a {
-            text-decoration: none;
-            color: var(--color-primary-dark);
-
-            transition: color .2s ease;
-
-            &:hover {
-                color: var(--color-primary);
-            }
-        }
-    }
-
     .service-button {
         position: relative;
         display: flex;
@@ -61,6 +18,7 @@
         max-width: 300px;
         padding: 10px 20px;
         border-radius: 10px; 
+        margin-top: 20px;
 
         transition: background-color .4s ease;
 

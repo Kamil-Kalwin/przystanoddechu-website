@@ -1,0 +1,48 @@
+@use 'functions' as fn;
+
+.part {
+    width: 100%;
+    h2 {
+        margin: 30px 0;
+    }
+}
+
+.library {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+
+    .card {
+        cursor: pointer;
+        background-color: var(--color-background);
+        border-radius: 10px;
+
+        box-shadow: 
+            2px 3px 0 1px var(--color-sage),
+            -1px -1px 0 1px var(--color-sage);
+
+        img {
+            display: block;
+            width: 100%;
+            border-radius: 10px 10px 0 0;
+        }
+
+        h3 {
+            text-align: center;
+            padding: 20px 10px;
+            text-decoration: none;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 10px;
+            background-color: var(--color-sage);
+
+            >p {
+                text-decoration: none;
+                color: var(--color-text);
+            }
+        }
+    }
+}

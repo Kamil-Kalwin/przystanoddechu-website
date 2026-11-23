@@ -29,12 +29,18 @@ export const routes: Routes = [
         path: 'podroze/:url',
         loadComponent: () => import('./pages/travels/travel/travel.component').then(m => m.TravelPage)
     },
-
     { 
         path: 'wydarzenia', 
         loadComponent: () => import('./pages/events/events.component').then(m => m.EventsPage)
     },
-
+    { 
+        path: 'biblioteka', 
+        loadComponent: () => import('./pages/library/library.component').then(m => m.LibraryPage)
+    },
+    {
+        path: 'biblioteka/:url',
+        loadComponent: () => import('./pages/library/blog/blog.component').then(m => m.BlogPage)
+    },
     { 
         path: 'opinie', 
         loadComponent: () => import('./pages/reviews/reviews.component').then(m => m.ReviewsPage)
