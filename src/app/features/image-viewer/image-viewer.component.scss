@@ -17,7 +17,7 @@
     align-items: center;
     color: var(--color-white);
 
-    font-size: 20px;
+    font-size: 15px;
     padding: 20px;
     background-color: #00000050;
 
@@ -53,6 +53,8 @@
         align-items: center;
         justify-content: center;
         width: 10%;
+        min-width: 50px;
+        z-index: 3;
 
         transition: background-color .4s ease;
 
@@ -76,9 +78,11 @@
         align-items: center;
         justify-content: center;
         height: 100%;
+        padding: 10px;
         img {
             max-height: 80vh;
             max-width: 1200px;
+            width: 100%;
         }
 
         .info {

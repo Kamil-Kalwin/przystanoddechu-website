@@ -10,6 +10,24 @@
     ul {
         margin-left: 50px;
     }
+
+    @media (max-width: 500px) {
+        padding: 20px 10px;
+
+        .text {
+            .image {
+                float: none;
+                margin-left: auto;
+                margin-right: auto;
+
+                margin-bottom: 10px;
+            }
+        }
+
+        .cite {
+            padding: 20px 5px;
+        }
+    }
 }
 
 .cite {
@@ -25,10 +43,14 @@
     margin-top: 30px;
     white-space: pre-line;
 
-    img {
+    .image {
         float: right;
         max-width: 400px;
         margin-left: 30px;
+
+        img {
+            width: 100%;
+        }
     }
 }
 
@@ -48,6 +70,13 @@
 
         @media (max-width: 800px) {
             columns: 2;
+        }
+
+        @media (max-width: 500px) {
+            column-gap: 10px;
+            img {
+                margin-bottom: 10px;
+            }
         }
     }
 }

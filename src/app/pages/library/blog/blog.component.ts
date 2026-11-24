@@ -34,11 +34,11 @@ export class BlogPage {
             const travel = this.configService.library().find(p => p.path === url);
 
             this.currentBlog.set(travel);
-        });
 
-        this.configService.getMDFile(this.currentBlog()?.content || "").subscribe((res) => {
-            this.markdownConfig.set(this.markdownParser.parse(res));
-        });
+            this.configService.getMDFile(this.currentBlog()?.content || "").subscribe((res) => {
+                this.markdownConfig.set(this.markdownParser.parse(res));
+            });
+        }); 
     }
 
     getNextPost = computed(() => {

@@ -1,6 +1,6 @@
-import { Component, signal } from '@angular/core';
-import { Gallery } from '@core/config/gallery';
+import { Component, computed, inject, signal } from '@angular/core';
 import { ImageViewerComponent } from '@features/image-viewer/image-viewer.component';
+import { ConfigService } from '@features/services/config.service';
 
 @Component({
     selector: 'page-gallery',
@@ -9,12 +9,15 @@ import { ImageViewerComponent } from '@features/image-viewer/image-viewer.compon
     imports: [ImageViewerComponent],
 })
 export class GalleryPage {
-    readonly GalleryImages = Gallery;
+    private readonly configService = inject(ConfigService);
+    readonly GalleryImages = this.configService.gallery();
 
-    readonly imageViewerImages = Gallery.map((img) => ({
-        src: img.image,
-        author: img.author
-    }))
+    readonly imageViewerImages = computed(() => {
+        return this.configService.gallery().map((img) => ({
+            src: img.image,
+            author: img.author
+        }))
+    })
 
     isViewerOpen = signal<boolean>(false);
     activeIdx = signal<number>(0);

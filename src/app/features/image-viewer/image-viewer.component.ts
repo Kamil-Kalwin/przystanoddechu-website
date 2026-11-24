@@ -1,4 +1,4 @@
-import { Component, computed, effect, input, output, signal } from "@angular/core";
+import { Component, computed, effect, HostListener, input, output, signal } from "@angular/core";
 
 export interface ViewerImage {
     src: string,
@@ -26,6 +26,21 @@ export class ImageViewerComponent {
         effect(() => {
             this.activeImageIdx.set(this.activeIdx());
         })
+    }
+
+    @HostListener('document:keydown', ['$event'])
+    handleKeyboardEvent(event: KeyboardEvent) {
+        switch (event.key) {
+            case "ArrowLeft":
+                this.prev();
+                break;
+            case "ArrowRight":
+                this.next();
+                break;
+            case "Escape":
+                this.close();
+                break;
+        }
     }
 
     next() {

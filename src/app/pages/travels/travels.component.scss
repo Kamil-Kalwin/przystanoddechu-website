@@ -49,5 +49,15 @@
             }
         }
     }
+
+    @media (max-width: 800px) {
+        padding: 0;
+        gap: 20px;
+    }
+
+    @media (max-width: 500px) {
+        display: flex;
+        flex-direction: column;
+    }
     
 }

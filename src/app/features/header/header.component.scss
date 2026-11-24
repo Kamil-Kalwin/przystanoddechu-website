@@ -33,6 +33,7 @@
         transition: color .2s ease-in;
         text-decoration: none;
         color: var(--text-color);
+        font-size: 15px;
         &:hover {
             color: var(--color-accent-500);
         }

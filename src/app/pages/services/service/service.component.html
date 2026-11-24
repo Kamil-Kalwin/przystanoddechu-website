@@ -2,7 +2,7 @@
     <h2>{{currentService()?.title}}</h2>
 
     <div class="part">
-        <img [src]="'assets/images/'+currentService()?.image" alt="">
+        <div class="image"><img [src]="'assets/images/'+currentService()?.image" alt=""></div>
 
         @if (parsedMarkdown()) {
             <app-article [contentBlocks]="parsedMarkdown()?.blocks || []" [viewerImages]="parsedMarkdown()?.images || []"></app-article>
