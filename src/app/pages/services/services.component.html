@@ -4,13 +4,13 @@
     <br>Zobacz co jest Ci teraz najbliższe.</h3>
 
     <div class="part">
-        @for (serviceType of ServicesTypes | keyvalue; track $index) {
+        @for (serviceType of Services; track $index) {
             <div class="card">
-                <img class="card-image" [src]="'assets/images/'+serviceType.value.image">
-                <div class="card-title">{{serviceType.value.title}}</div>
-                <div class="card-description">{{serviceType.value.description}}</div>
+                <img class="card-image" [src]="'assets/images/'+serviceType.image">
+                <div class="card-title">{{serviceType.title}}</div>
+                <div class="card-description">{{serviceType.description}}</div>
                 <div class="card-buttons">
-                    @for (service of servicesByServiceType(serviceType.key); track $index) {
+                    @for (service of serviceType.services; track $index) {
                         <a [href]="'uslugi/'+service.url">{{service.title}}</a>
                     }
                 </div>

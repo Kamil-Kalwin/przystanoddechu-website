@@ -24,7 +24,7 @@ export class ServicePage {
         this.route.paramMap.subscribe(params => {
             const url = params.get('url');
 
-            const travel = this.configService.services().find(s => s.url === url);
+            const travel = this.configService.services().map((service) => service.services).flat().find(s => s.url === url);
 
             this.currentService.set(travel);
         });

@@ -14,7 +14,7 @@ export class GalleryPage {
 
     readonly imageViewerImages = computed(() => {
         return this.configService.gallery().map((img) => ({
-            src: img.image,
+            src: 'gallery/' + img.image,
             author: img.author
         }))
     })

@@ -4,7 +4,7 @@
     <div class="gallery">
         @for (image of GalleryImages; track $index; let i = $index) {
             <div class="image" (click)="openViewer(i)">
-                <img [src]="'assets/images/'+image.image">
+                <img [src]="'assets/images/gallery/'+image.image">
                 <div class="image-author">Autor: {{image.author}}</div>
             </div>
         }

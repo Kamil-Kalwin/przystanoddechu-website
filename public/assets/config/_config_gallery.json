@@ -1,43 +1,234 @@
 [
     {
-        "author": "Bernadeta",
-        "image": "gallery_1.jpg"
+        "image": "ELA_S_IMAG1237.jpg",
+        "author": "Ela S."
     },
     {
-        "author": "Gosia M.",
-        "image": "gallery_2.jpg"
+        "image": "ELA_C_IMAG3179.jpg",
+        "author": "Ela Czerska"
     },
     {
-        "author": "Alicja",
-        "image": "gallery_3.jpg"
-    },
-
-    {
-        "author": "Bernadeta",
-        "image": "gallery_1.jpg"
+        "image": "ELA_C_IMAG1249.jpg",
+        "author": "Ela Czerska"
     },
     {
-        "author": "Gosia M.",
-        "image": "gallery_2.jpg"
+        "image": "GOS_S_IMAG0117.jpg",
+        "author": "Gosia S."
     },
     {
-        "author": "Alicja",
-        "image": "gallery_3.jpg"
+        "image": "GOS_C_IMAG1012.jpg",
+        "author": "Gosia C."
     },
     {
-        "author": "Gosia M.",
-        "image": "gallery_2.jpg"
+        "image": "GOS_IMAG1217.jpg",
+        "author": "Gosia"
     },
     {
-        "author": "Alicja",
-        "image": "gallery_3.jpg"
+        "image": "GOS_M_IMAG1218.jpg",
+        "author": "Gosia M."
     },
     {
-        "author": "Bernadeta",
-        "image": "gallery_1.jpg"
+        "image": "AND_IMAG0185.jpg",
+        "author": "Andrzej"
     },
     {
-        "author": "Alicja",
-        "image": "gallery_3.jpg"
+        "image": "ANI_IMAG1173.jpg",
+        "author": "Ania"
+    },
+    {
+        "image": "GOS_S_IMAG0076.jpg",
+        "author": "Gosia S."
+    },
+    {
+        "image": "GOS_S_IMAG0014.jpg",
+        "author": "Gosia S."
+    },
+    {
+        "image": "BOZ_IMAG1081.jpg",
+        "author": "Bożena"
+    },
+    {
+        "image": "ELA_C_IMAG1243.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "BER_IMAG1859.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "BER_IMAG2019.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "KAS_M_IMAG0250.jpg",
+        "author": "Kasia M."
+    },
+    {
+        "image": "KAS_M_IMAG0214.jpg",
+        "author": "Kasia M."
+    },
+    {
+        "image": "ANI_P_IMAG0134.jpg",
+        "author": "Ania P."
+    },
+    {
+        "image": "ANI_P_IMAG0249.jpg",
+        "author": "Ania P."
+    },
+    {
+        "image": "KAS_IMAG1006.jpg",
+        "author": "Kasia"
+    },
+    {
+        "image": "ELA_C_IMAG1238.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "BER_IMAG2151.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "ELA_C_IMAG3168.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "ELA_C_IMAG0931.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "ELA_C_IMAG1244.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "KAM_K_IMAG1873.jpg",
+        "author": "Kamila K."
+    },
+    {
+        "image": "ELA_C_IMAG0210.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "KAM_K_IMAG0252.jpg",
+        "author": "Kamila K."
+    },
+    {
+        "image": "ELA_C_IMAG1235.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "ELA_C_IMAG1871.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "ELA_C_IMAG1248.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "GOS_M_IMAG1637.jpg",
+        "author": "Gosia M."
+    },
+    {
+        "image": "ALI_IMAG1107.jpg",
+        "author": "Alicja"
+    },
+    {
+        "image": "GOS_M_IMAG1618.jpg",
+        "author": "Gosia M."
+    },
+    {
+        "image": "BER_IMAG1064.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "ELA_C_IMAG1239.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "GOS_C_IMAG1259.jpg",
+        "author": "Gosia C."
+    },
+    {
+        "image": "BER_IMAG1062.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "ELA_C_IMAG1236.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "BER_IMAG2018.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "ELA_C_IMAG3188.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "ELA_C_IMAG3175.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "KAS_M_IMAG2343.jpg",
+        "author": "Kasia M."
+    },
+    {
+        "image": "BOZ_IMAG0050.jpg",
+        "author": "Bożena"
+    },
+    {
+        "image": "ELA_C_IMAG1240.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "BER_IMAG2016.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "GOS_M_IMAG1011.jpg",
+        "author": "Gosia M."
+    },
+    {
+        "image": "GOS_IMAG2603.jpg",
+        "author": "Gosia"
+    },
+    {
+        "image": "ALI_IMAG1109.jpg",
+        "author": "Alicja"
+    },
+    {
+        "image": "ANI_P_IMAG0182.jpg",
+        "author": "Ania P."
+    },
+    {
+        "image": "ELA_C_IMAG1242.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "ALI_IMAG1105.jpg",
+        "author": "Alicja"
+    },
+    {
+        "image": "ELA_C_IMAG3180.jpg",
+        "author": "Ela Czerska"
+    },
+    {
+        "image": "BER_IMAG1492.jpg",
+        "author": "Bernadeta"
+    },
+    {
+        "image": "KAS_M_IMAG1874.jpg",
+        "author": "Kasia M."
+    },
+    {
+        "image": "GOS_M_IMAG1216.jpg",
+        "author": "Gosia M."
+    },
+    {
+        "image": "GOS_C_IMAG1872.jpg",
+        "author": "Gosia C."
+    },
+    {
+        "image": "GOS_C_IMAG2179.jpg",
+        "author": "Gosia C."
     }
 ]

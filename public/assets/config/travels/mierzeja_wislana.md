@@ -9,3 +9,26 @@ Dla wielu z nas spanie na plaży było nowością. Trzeba było zdecydować: czy
 Niedziela była bardzo gorąca – 33 stopnie. Miałyśmy bilety powrotne na autobus i 17 km do przejścia. Ten dzień był bardziej wymagający fizycznie i psychicznie. Dałyśmy radę. Szczęśliwe usiadłyśmy w lekko klimatyzowanym autobusie, który zabrał nas do domu. Może bolały nas nogi, może byłyśmy niewyspane i zmęczone, ale jakie to miało znaczenie? Takie przygody wywołują uśmiech w całym ciele, odkrywają w nas ukryte siły, pozwalają odpuścić i przynoszą ogrom radości oraz satysfakcji.
 
 Patrząc na siebie nawzajem, widziałyśmy nie tylko zmęczenie, ale też blask w oczach i uśmiechy pełne satysfakcji. Każda z nas wróciła bogatsza o doświadczenia, które pozostaną z nami na zawsze. Ta podróż była nie tylko fizycznym wyzwaniem, ale też duchową odnową, pozwalającą nam odkryć, jak wiele jesteśmy w stanie osiągnąć, kiedy jesteśmy w harmonii z sobą i otaczającym nas światem.
+
+![](travels/mierzeja_wislana/IMAG1122-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1127-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1130-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1137-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1145-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1159-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1171-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1172-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1175-EFFECTS-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG1178-600x600.jpg)
+![](travels/mierzeja_wislana/IMAG117921-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0074-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0085-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0090-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0097-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0101-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0103-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0108-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0114-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0119-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0120-600x600.jpg)
+![](travels/mierzeja_wislana/IMG-20240630-WA0125-600x600.jpg)

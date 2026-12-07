@@ -1,121 +1,154 @@
 [
     {
-        "title": "8 tygodniowe kursy uważności",
-        "serviceType": "MINDFULNESS",
-        "url": "8-tygodniowy-kurs-uwaznosci-mbct",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Sprawdź najbliższą edycję",
-            "path": "/wydarzenia"
-        },
-        "content": "services/8_tygodniowe_kursy_uwaznosci.md"
+        "title": "Uważność",
+        "description": "Praktyka, która pomaga zatrzymać się, zauważać to, co dzieje się w Tobie i wokół Ciebie oraz bardziej świadomie odpowiadać na codzienne doświadczenia.",
+        "image": "services/uwaznosc.jpg",
+        "services": [
+            {
+                "title": "8 tygodniowe kursy uważności",
+                "serviceType": "MINDFULNESS",
+                "url": "8-tygodniowy-kurs-uwaznosci-mbct",
+                "image": "services/8_tygodniowe_kursy_uwaznosci.jpg",
+                "button": {
+                    "text": "Sprawdź najbliższą edycję",
+                    "path": "/wydarzenia"
+                },
+                "content": "services/8_tygodniowe_kursy_uwaznosci.md"
+            },
+            {
+                "title": "Warsztaty i treningi uważności",
+                "serviceType": "MINDFULNESS",
+                "url": "warsztaty-i-treningi-uwaznosci",
+                "image": "services/warsztaty_i_treningi_uwaznosci.jpg",
+                "button": {
+                    "text": "Zapytaj o warsztat",
+                    "mail": "mailto:przystanoddechu@gmail.com?subject=Warsztaty uważności"
+                },
+                "content": "services/warsztaty_i_treningi_uwaznosci.md"
+            },
+            {
+                "title": "Medytacje",
+                "serviceType": "MINDFULNESS",
+                "url": "medytacje",
+                "image": "services/medytacje.jpg",
+                "button": {
+                    "text": "Sprawdź aktualne spotkania",
+                    "path": "/wydarzenia"
+                },
+                "content": "services/medytacje.md"
+            }
+        ]
     },
     {
-        "title": "Warsztaty i treningi uważności",
-        "serviceType": "MINDFULNESS",
-        "url": "warsztaty-i-treningi-uwaznosci",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Zapytaj o warsztat",
-            "mail": "mailto:przystanoddechu@gmail.com?subject=Warsztaty uważności"
-        },
-        "content": "services/warsztaty_i_treningi_uwaznosci.md"
+        "title": "Oddech",
+        "description": "Sposób, w jaki oddychasz, ma znaczenie dla zdrowia i samopoczucia. Możesz lepiej poznać swój oddech i uczyć się korzystać z niego świadomie.",
+        "image": "services/oddech.jpg",
+        "services": [
+            {
+                "title": "Metoda Butejki",
+                "serviceType": "BREATH",
+                "url": "metoda-butejki",
+                "image": "services/metoda_butejki.jpg",
+                "button": {
+                    "text": "Umów się na spotkanie",
+                    "mail": "mailto:przystanoddechu@gmail.com?subject=Metoda Butejki"
+                },
+                "content": "services/metoda_butejki.md"
+            },
+            {
+                "title": "Coaching oddechowy",
+                "serviceType": "BREATH",
+                "url": "coaching-oddechowy",
+                "image": "services/coaching_oddechowy.jpg",
+                "button": {
+                    "text": "Umów się na spotkanie",
+                    "mail": "mailto:przystanoddechu@gmail.com?subject=Coaching oddechowy"
+                },
+                "content": "services/coaching_oddechowy.md"
+            },
+            {
+                "title": "Warsztaty oddechowe",
+                "serviceType": "BREATH",
+                "url": "warsztaty-oddechowe",
+                "image": "services/warsztaty_oddechowe.jpg",
+                "button": {
+                    "text": "Skontaktuj się",
+                    "mail": "mailto:przystanoddechu@gmail.com?subject=Warsztaty oddechowe"
+                },
+                "content": "services/warsztaty_oddechowe.md"
+            }
+        ]
     },
     {
-        "title": "Medytacje",
-        "serviceType": "MINDFULNESS",
-        "url": "medytacje",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Sprawdź aktualne spotkania",
-            "path": "/wydarzenia"
-        },
-        "content": "services/medytacje.md"
+        "title": "Kreatywność",
+        "description": "Przestrzeń do swobodnego tworzenia, eksperymentowania z kolorem i podążania za własną intuicją. Bez potrzeby umiejętności malarskich i bez gotowego pomysłu na efekt.",
+        "image": "services/kreatywnosc.jpg",
+        "services": [
+            {
+                "title": "Malarstwo intuicyjne Vedic Art",
+                "serviceType": "CREATIVITY",
+                "url": "malarstwo-intuicyjne-vedic-art",
+                "image": "services/vedic_art.jpg",
+                "button": {
+                    "text": "Najbliższe spotkanie Vedic Art",
+                    "path": "/wydarzenia"
+                },
+                "content": "services/vedic_art.md"
+            },
+            {
+                "title": "Medytuję i maluję",
+                "serviceType": "CREATIVITY",
+                "url": "medytuje-i-maluje",
+                "image": "services/medytuje_i_maluje.jpg",
+                "button": {
+                    "text": "Sprawdź najbliższy termin",
+                    "path": "/wydarzenia"
+                },
+                "content": "services/medytuje_i_maluje.md"
+            }
+        ]
     },
     {
-        "title": "Metoda Butejki",
-        "serviceType": "BREATH",
-        "url": "metoda-butejki",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Umów się na spotkanie",
-            "mail": "mailto:przystanoddechu@gmail.com?subject=Metoda Butejki"
-        },
-        "content": "services/metoda_butejki.md"
+        "title": "Ciało i Ruch",
+        "description": "Różne sposoby bycia w ruchu i w kontakcie z ciałem - od spokojnej jogi yin po swobodne, spontaniczne po-ruszenie.",
+        "image": "services/cialo_i_ruch.jpg",
+        "services": [
+            {
+                "title": "Joga Yin",
+                "serviceType": "BODY",
+                "url": "joga-yin",
+                "image": "services/joga_yin.jpg",
+                "button": {
+                    "text": "Zapisuje się",
+                    "mail": "mailto:przystanoddechu@gmail.com?subject=Joga Yin"
+                },
+                "content": "services/joga_yin.md"
+            },
+            {
+                "title": "Spontaniczne po-ruszenie",
+                "serviceType": "BODY",
+                "url": "spontaniczne-po-ruszenie",
+                "content": "services/spontaniczne_po_ruszenie.md"
+            }
+        ]
     },
     {
-        "title": "Coaching oddechowy",
-        "serviceType": "BREATH",
-        "url": "coaching-oddechowy",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Umów się na spotkanie",
-            "mail": "mailto:przystanoddechu@gmail.com?subject=Coaching oddechowy"
-        },
-        "content": "services/coaching_oddechowy.md"
-    },
-    {
-        "title": "Warsztaty oddechowe",
-        "serviceType": "BREATH",
-        "url": "warsztaty-oddechowe",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Skontaktuj się",
-            "mail": "mailto:przystanoddechu@gmail.com?subject=Warsztaty oddechowe"
-        },
-        "content": "services/warsztaty_oddechowe.md"
-    },
-    {
-        "title": "Malarstwo intuicyjne Vedic Art",
-        "serviceType": "CREATIVITY",
-        "url": "malarstwo-intuicyjne-vedic-art",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Najbliższe spotkanie Vedic Art",
-            "path": "/wydarzenia"
-        },
-        "content": "services/malarstwo_intuicyjne_vedic_art.md"
-    },
-    {
-        "title": "Medytuję i maluję",
-        "serviceType": "CREATIVITY",
-        "url": "medytuje-i-maluje",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Sprawdź najbliższy termin",
-            "path": "/wydarzenia"
-        },
-        "content": "services/medytuje_i_maluje.md"
-    },
-    {
-        "title": "Joga Yin",
-        "serviceType": "BODY",
-        "url": "joga-yin",
-        "image": "service_1.jpeg",
-        "button": {
-            "text": "Zapisuje się",
-            "mail": "mailto:przystanoddechu@gmail.com?subject=Joga Yin"
-        },
-        "content": "services/joga_yin.md"
-    },
-    {
-        "title": "Spontaniczne po-ruszenie",
-        "serviceType": "BODY",
-        "url": "spontaniczne-po-ruszenie",
-        "image": "service_1.jpeg",
-        "content": "services/spontaniczne_po_ruszenie.md"
-    },
-    {
-        "title": "Spotkania stacjonarne",
-        "serviceType": "WOMENS",
-        "url": "spotkania-stacjonarne",
-        "content": "services/spotkania_stacjonarne.md"
-    },
-    {
-        "title": "Wspólne wyjazdy",
-        "serviceType": "WOMENS",
-        "url": "wspolne-wyjazdy",
-        "image": "service_1.jpeg",
-        "content": "services/wspolne_wyjazdy.md"
+        "title": "Strefa Kobiet",
+        "description": "Spotkania i wyjazdy dla kobiet, w których  jest czas na rozmowę, wspólne doświadczenie, praktykę, twórczość i po prostu bycie razem.",
+        "image": "services/strefa_kobiet.jpg",
+        "services": [
+            {
+                "title": "Spotkania stacjonarne",
+                "serviceType": "WOMENS",
+                "url": "spotkania-stacjonarne",
+                "content": "services/spotkania_stacjonarne.md"
+            },
+            {
+                "title": "Wspólne wyjazdy",
+                "serviceType": "WOMENS",
+                "url": "wspolne-wyjazdy",
+                "content": "services/wspolne_wyjazdy.md"
+            }
+        ]
     }
 ]

@@ -1,6 +1,6 @@
 <main>
     <div class="hero">
-        <img src="assets/images/landing_page_banner.png">
+        <div class="image"><img src="assets/images/landing_page_banner.png"></div>
         <div class="main-text">
             <h1>Przystań Oddechu</h1>
             <p>
@@ -44,7 +44,7 @@
 
                         <div class="card-overlay">
                             <div class="service-list">
-                                @for (service of getServicesByType(serviceType.serviceType); track $index) {
+                                @for (service of serviceType.services; track $index) {
                                     <a [routerLink]="'/uslugi/'+service.url">{{service.title}}</a>
                                 }
                             </div>

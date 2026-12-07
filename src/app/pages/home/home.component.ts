@@ -1,7 +1,6 @@
 import { Component, computed, inject, OnDestroy, OnInit, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ClientReviews } from '@core/config/reviews';
-import { ServicesTypeConfigData, ServiceTypeEnum } from '@core/config/services';
 import { CarouselComponent } from '@features/carousel/carousel.component';
 import { ConfigService } from '@features/services/config.service';
 
@@ -16,7 +15,7 @@ import { ConfigService } from '@features/services/config.service';
 export class HomePage implements OnInit, OnDestroy {
     private configService = inject(ConfigService);
 
-    readonly ServiceTypes = Object.entries(ServicesTypeConfigData).map((service) => ({serviceType: service[0], ...service[1]}));
+    readonly ServiceTypes = this.configService.services();
  
     readonly keywords: string[] = ['Uważność', 'Oddech', 'Ruch', 'Twórczość', 'Podróże', 'Spotkania'];
 
@@ -81,10 +80,6 @@ export class HomePage implements OnInit, OnDestroy {
         if (this.intervalId) return;
 
         this.startTimer();
-    }
-
-    getServicesByType(serviceType: ServiceTypeEnum) {
-        return this.configService.services().filter((service) => service.serviceType == serviceType);
     }
 
     changeReview(id: number) {

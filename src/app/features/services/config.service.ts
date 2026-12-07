@@ -1,10 +1,10 @@
-import { Injectable, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { forkJoin, map, Observable, of, tap } from 'rxjs';
-import { ServiceConfig } from '@core/config/services';
-import { TravelConfig } from '@core/config/travels';
-import { LibraryConfig } from '@core/config/library';
+import { inject, Injectable, signal } from '@angular/core';
 import { GalleryImageConfig } from '@core/config/gallery';
+import { LibraryConfig } from '@core/config/library';
+import { ServiceTypeConfig } from '@core/config/services';
+import { TravelConfig } from '@core/config/travels';
+import { forkJoin, map, Observable, of, tap } from 'rxjs';
 
 @Injectable({
     providedIn: 'root'
@@ -13,7 +13,7 @@ export class ConfigService {
     private http = inject(HttpClient);
 
     loaded = signal(false);
-    services = signal<ServiceConfig[]>([]);
+    services = signal<ServiceTypeConfig[]>([]);
     travels = signal<TravelConfig[]>([]);
     library = signal<LibraryConfig[]>([]);
     gallery = signal<GalleryImageConfig[]>([]);
@@ -39,8 +39,8 @@ export class ConfigService {
         );
     }
 
-    getServicesConfig(): Observable<ServiceConfig[]> {
-        return this.http.get<ServiceConfig[]>(`assets/config/services/_config.json`);
+    getServicesConfig(): Observable<ServiceTypeConfig[]> {
+        return this.http.get<ServiceTypeConfig[]>(`assets/config/services/_config.json`);
     }
 
     getTravelsConfig(): Observable<TravelConfig[]> {

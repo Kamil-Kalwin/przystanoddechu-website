@@ -15,3 +15,18 @@ Trzeciego dnia wyruszyliśmy wcześnie rano, kierując się w stronę Elbląga. 
 Podczas tej podróży najbardziej uderzyło mnie to, jak wyraźnie dostrzegalne były różne aspekty naszej rzeczywistości. Z jednej strony, zmagaliśmy się z wymagającymi wzniesieniami i trudnymi warunkami po burzy. Z drugiej strony, wspaniałość natury, piękne widoki natychmiast ładowały baterię. Spotykaliśmy się z ogromną życzliwością ludzi, ich uśmiechem, autentycznością, a z drugiej doświadczaliśmy bolesnych emocji patrząc jaki mamy degradacyjny wpływ na środowiska – śmieci i zniszczenia, które mijaliśmy, krwawiły nasze serca.
 
 Ta wyprawa była jak kalejdoskop – pełna kolorów, różnorodnych wyzwań i wrażeń. Wszystkie te doświadczenia działy się jednocześnie, tworząc niezwykłe wielowymiarowe przeżycia. To była podróż pełna refleksji i nowych doświadczeń, która na długo pozostanie w naszej pamięci. Czy pojechałabym jeszcze raz? Oczywiście! I choć jak zawsze spotykam ludzi, którzy pukają się w głowę dlaczego to sobie robię, to jest jak smak którego nie da się opisać póki się nie zasmakuje. To smak pełni życia, smak mocy, smak radości. Przez takie doświadczenia moje codzienne życie nabiera innego znaczenia, trudne już nie jest takie trudne, na wiele rzeczy już  w ogóle nie zwracam uwagi, a wiele piękna, zwykłości zaczyna błyszczeć coraz bardziej.
+
+![](travels/hel_elblag/IMAG1252-600x600.jpg)
+![](travels/hel_elblag/IMAG1253-600x600.jpg)
+![](travels/hel_elblag/IMAG1255-600x600.jpg)
+![](travels/hel_elblag/IMAG1256-600x600.jpg)
+![](travels/hel_elblag/IMAG1257-600x600.jpg)
+![](travels/hel_elblag/IMAG1258-600x600.jpg)
+![](travels/hel_elblag/IMAG1264-600x600.jpg)
+![](travels/hel_elblag/IMAG1285-600x600.jpg)
+![](travels/hel_elblag/IMG-20240718-WA0000-600x600.jpg)
+![](travels/hel_elblag/IMG-20240718-WA0015-600x600.jpg)
+![](travels/hel_elblag/IMG-20240718-WA0016-600x600.jpg)
+![](travels/hel_elblag/IMG-20240718-WA0017-600x600.jpg)
+![](travels/hel_elblag/IMG-20240718-WA0029-600x600.jpg)
+![](travels/hel_elblag/IMG-20240718-WA0035-600x600.jpg)

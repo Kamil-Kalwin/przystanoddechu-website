@@ -13,3 +13,15 @@ Poczułyśmy wyjątkowe poczucie wspólnoty podczas tej wyprawy. Choć każda z 
 Serdecznie dziękujemy wszystkim uczestniczkom za wspólnie spędzony czas i za odkrywanie magii chwili obecnej razem z nami. Mamy nadzieję, że doświadczenia z tej wyprawy pozostaną z Wami na długo i że znów spotkamy się na kolejnych wędrówkach, pełnych spokoju, radości i odkryć.
 
 Z niecierpliwością czekamy na nasze następne wyprawy, pełne autentycznych chwil i odkryć wśród natury. Zatem, do zobaczenia na szlaku!
+
+![](travels/jelenia_dolina/IMAG1016-600x600.jpg)
+![](travels/jelenia_dolina/IMAG1031-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0002-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0005-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0009-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0022-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0029-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0036-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240518-WA0039-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240519-WA0001-600x600.jpg)
+![](travels/jelenia_dolina/IMG-20240519-WA0013-600x600.jpg)

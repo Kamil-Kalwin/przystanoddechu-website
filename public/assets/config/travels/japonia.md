@@ -1,54 +1,476 @@
 ## 08 czerwiec-29 czerwiec 2026r.
 
 Po 12h lądujemy w Tokio Narita, cudowne uczucie rozprostować nogi, powietrze jest ciepłe i mimo godziny 19tej jest już ciemno. Ruszamy dalej do naszego pierwszego wynajętego domu na czas zwiedzania stolicy.
-
-![Lecimy...](travels/japonia/japonia_01.jpg)
-![Pierwszy nocleg w Tokio](travels/japonia/japonia_02.jpg)
-![](travels/japonia/japonia_03.jpg)
-![](travels/japonia/japonia_04.jpg)
-![](travels/japonia/japonia_05.jpg)
-
+\
+\
+![Lecimy...](travels/japonia/20260610_103744-600x600.jpg)
+![Pierwszy nocleg w Tokio](travels/japonia/20260610_224653-600x600.jpg)
+![](travels/japonia/20260610_224627-600x600.jpg)
+![](travels/japonia/20260610_224639-600x600.jpg)
+![](travels/japonia/20260610_224644-600x600.jpg)
+![](travels/japonia/20260610_224649-600x600.jpg)
+\
+\
 Po pysznym polsko-japońskim (jajecznica z grzybkami shitake, miso, sałatka) śniadanku ruszamy zwiedzać Tokio. Poruszanie się po tym niezwykle uporządkowanym mieście jest jak podróż po obcej planecie. To miasto ma tyle mieszkańców co cała Polska. Jest tu mieszanka wszystkiego, świecących bilbordów i nowoczesności, biznesu, tradycji i różnorodnych smaków. Ciesze się, że mogłam tego doświadczyć, ale tyle mi wystarczy w Centrum (Akihabara, Shibuya, Shinjuku) 🙂
-
-
+\
+\
+![Natto- tradycyjne danie japońskie z fermentowanej soi](travels/japonia/20260611_100219-600x600.jpg)
+![Zupka miso, tutaj podawan praktycznie do każdego posiłku](travels/japonia/20260611_100232-600x600.jpg)
+![](travels/japonia/20260611_122157-600x600.jpg)
+![](travels/japonia/20260611_124045-600x600.jpg)
+![](travels/japonia/20260611_141424-600x600.jpg)
+![](travels/japonia/20260611_153700-600x600.jpg)
+![Shibuya Crossing – słynne skrzyżowanie w Japonii](travels/japonia/20260611_160622-600x600.jpg)
+![](travels/japonia/20260611_160642-600x600.jpg)
+![](travels/japonia/20260611_161022-600x600.jpg)
+![](travels/japonia/20260611_161139-600x600.jpg)
+![](travels/japonia/20260611_165640-600x600.jpg)
+![Tokijski Urząd Metropolitalny i w dalszej częsci widok z jedo górnych pięter ](travels/japonia/20260611_165703-600x600.jpg)
+![My też sobie odpoczniemy … na sztucznej trawie 🙂](travels/japonia/IMG-20260611-WA0001-600x600.jpg)
+![](travels/japonia/20260611_170115-600x600.jpg)
+![](travels/japonia/20260611_173324-600x600.jpg)
+![](travels/japonia/20260611_173655-600x600.jpg)
+![](travels/japonia/20260611_174135-600x600.jpg)
+![](travels/japonia/20260611_174323-600x600.jpg)
+![](travels/japonia/20260611_174427-600x600.jpg)
+![](travels/japonia/20260611_174504-600x600.jpg)
+![](travels/japonia/20260611_174518-600x600.jpg)
+![](travels/japonia/20260611_174548-600x600.jpg)
+![](travels/japonia/20260611_174600-600x600.jpg)
+![](travels/japonia/20260611_182357-600x600.jpg)
+![](travels/japonia/20260611_182514-600x600.jpg)
+![](travels/japonia/20260611_183002-600x600.jpg)
+![](travels/japonia/20260611_183055-600x600.jpg)
+![](travels/japonia/20260611_183119-600x600.jpg)
+![](travels/japonia/20260611_183325-600x600.jpg)
+![](travels/japonia/20260611_183327-600x600.jpg)
+![](travels/japonia/20260611_183934-600x600.jpg)
+![](travels/japonia/20260611_183945-600x600.jpg)
+![](travels/japonia/20260611_191350-1-600x600.jpg)
+![](travels/japonia/20260611_191350-600x600.jpg)
+![](travels/japonia/20260611_191400-1-600x600.jpg)
+![](travels/japonia/20260611_192230-1-600x600.jpg)
+![Godzilla](travels/japonia/20260611_192448-600x600.jpg)
+![](travels/japonia/20260611_193405-600x600.jpg)
+![„Czerwona ulica”](travels/japonia/20260611_193835-600x600.jpg)
+![](travels/japonia/20260611_194109-600x600.jpg)
+\
+\
 Naszym celem dzisiaj jest Kamakura i wielki posąg Buddy, ale to nie jedyne co Nas czeka
-
-
+\
+\
+![Świątynia Hase-dera](travels/japonia/20260612_113713-600x600.jpg)
+![Jizō – opiekun dzieci, podróżnych oraz istot cierpiących.](travels/japonia/20260612_114407-600x600.jpg)
+![](travels/japonia/20260612_114643-600x600.jpg)
+![](travels/japonia/20260612_114807-600x600.jpg)
+![](travels/japonia/20260612_115009-600x600.jpg)
+![Jedenasto-twarzowa Kannon](travels/japonia/20260612_120112-600x600.jpg)
+![](travels/japonia/20260612_120503-600x600.jpg)
+![](travels/japonia/20260612_120529-600x600.jpg)
+![](travels/japonia/20260612_120834-600x600.jpg)
+![](travels/japonia/20260612_120910-600x600.jpg)
+![](travels/japonia/20260612_120940-600x600.jpg)
+![](travels/japonia/20260612_121204-600x600.jpg)
+![](travels/japonia/20260612_121225-600x600.jpg)
+![](travels/japonia/20260612_123047-600x600.jpg)
+![](travels/japonia/20260612_123421-600x600.jpg)
+![](travels/japonia/20260612_123538-600x600.jpg)
+![Kotoku-in i Wielki Budda Kamakury.](travels/japonia/20260612_125644-600x600.jpg)
+![Wnętrze Buddy do którego można wejści. Posąg Buddy ma 11,3 metra wysokości (bez cokołu) i waży około 121 ton. ](travels/japonia/20260612_130118-600x600.jpg)
+![Kencho](travels/japonia/20260612_145732-600x600.jpg)
+![](travels/japonia/20260612_150129-600x600.jpg)
+![](travels/japonia/20260612_150247-600x600.jpg)
+![](travels/japonia/20260612_150441-600x600.jpg)
+![](travels/japonia/20260612_151528-600x600.jpg)
+![](travels/japonia/20260612_152731-600x600.jpg)
+![](travels/japonia/20260612_153049-600x600.jpg)
+![](travels/japonia/20260612_153059-600x600.jpg)
+![](travels/japonia/20260612_153129-600x600.jpg)
+![](travels/japonia/20260612_153727-600x600.jpg)
+![Piękne Lotosy przy drodze do Tsurugaoka Hachimag](travels/japonia/20260612_161328-600x600.jpg)
+![](travels/japonia/20260612_161534-600x600.jpg)
+![](travels/japonia/20260612_161650-600x600.jpg)
+![](travels/japonia/20260612_161728-600x600.jpg)
+![](travels/japonia/20260612_162607-600x600.jpg)
+![](travels/japonia/20260612_162720-600x600.jpg)
+![Coś ciepłego i pożywnego](travels/japonia/20260612_142816-600x600.jpg)
+\
+\
 Przenosimy się do Kioto, po drodze odwiedzamy plantację herbaty, Fudżi na pokazało Nam się na chwilkę nieśmiało 🙂 
-
-
+\
+\
+![Góra Fudżi, kapryśna, często otacza się chmurami, czyniąc się jeszcze bardziej niedostępną i magiczną.](travels/japonia/IMG-20260613-WA0004-150x150.jpg)
+![Świątynia Shoin-ji](travels/japonia/20260613_152508-600x600.jpg)
+![](travels/japonia/20260613_152528-600x600.jpg)
+![](travels/japonia/20260613_152533-600x600.jpg)
+![](travels/japonia/20260613_153058-600x600.jpg)
+![](travels/japonia/20260613_153118-600x600.jpg)
+![](travels/japonia/20260613_153222-600x600.jpg)
+![](travels/japonia/20260613_161608-600x600.jpg)
+![](travels/japonia/20260613_161359-600x600.jpg)
+![List napisany w dawnych czasach do mieszkańca okolicy zmgającego się z zyciowymi trudnościami, przekazujący wskazania do praktyki](travels/japonia/20260613_161409-600x600.jpg)
+![Piękna medytacja na tej sali](travels/japonia/20260613_161518-600x600.jpg)
+![Robi się górzyście](travels/japonia/20260613_114547-600x600.jpg)
+![Plantacja herbaty](travels/japonia/20260613_122614-600x600.jpg)
+![](travels/japonia/20260613_122636-600x600.jpg)
+![](travels/japonia/20260613_125011-600x600.jpg)
+![Jedzonko w „wiejskim” stylu](travels/japonia/20260613_150759-600x600.jpg)
+![](travels/japonia/20260613_144449-600x600.jpg)
+![i na deser lody już w samochodzi bo jeszcze kawałek drogi przed Nami](travels/japonia/20260613_190406-600x600.jpg)
+![](travels/japonia/20260613_191716-600x600.jpg)
+![I Kioto, nasz pierwszy posiłek w hotelu w którym spędzimy kilka kolejnych nocy.](travels/japonia/20260613_205319-600x600.jpg)
+\
+\
 Uroki Kioto –  jedno z największych skupisk zabytków UNESCO na świecie. Ma ich aż 17!
-
-
+\
+\
+![Poranny Zazen w Świątyni Niebiańskiego Smoka](travels/japonia/20260614_100457-600x600.jpg)
+![](travels/japonia/20260614_101831-600x600.jpg)
+![](travels/japonia/20260614_1018311-600x600.jpg)
+![](travels/japonia/20260614_101940-600x600.jpg)
+![](travels/japonia/20260614_102454-600x600.jpg)
+![](travels/japonia/20260614_105535-600x600.jpg)
+![](travels/japonia/20260614_105914-600x600.jpg)
+![](travels/japonia/20260614_105958-600x600.jpg)
+![](travels/japonia/20260614_110237-600x600.jpg)
+![](travels/japonia/20260614_110408-600x600.jpg)
+![](travels/japonia/20260614_110437-600x600.jpg)
+![](travels/japonia/20260614_110808-600x600.jpg)
+![Świątynia Niebiańskiego Smoka](travels/japonia/20260614_111512-600x600.jpg)
+![Kioto jest miastem gdzie każdy może poprzechadzać się ulicami w tradycyjnym stroju.](travels/japonia/20260614_084621-600x600.jpg)
+![](travels/japonia/20260614_111805-600x600.jpg)
+![](travels/japonia/20260614_112231-600x600.jpg)
+![](travels/japonia/20260614_113310-600x600.jpg)
+![](travels/japonia/20260614_113728-600x600.jpg)
+![](travels/japonia/20260614_113808-600x600.jpg)
+![](travels/japonia/20260614_114315-600x600.jpg)
+![](travels/japonia/20260614_114751-600x600.jpg)
+![](travels/japonia/20260614_120728-600x600.jpg)
+![](travels/japonia/20260614_120731-600x600.jpg)
+![](travels/japonia/20260614_131537-600x600.jpg)
+![](travels/japonia/20260614_132052-600x600.jpg)
+![](travels/japonia/20260614_132101-600x600.jpg)
+![Siedząc i patrząc na 15 kamieni, zawsze można dostrzec maksymalnie 14, przypomnienie, że nigdy nie widzimy całości obrazu.](travels/japonia/20260614_133159-600x600.jpg)
+![Świątynia Spokojnego Smoka](travels/japonia/20260614_133533-600x600.jpg)
+![](travels/japonia/20260614_133907-600x600.jpg)
+![](travels/japonia/20260614_142703-600x600.jpg)
+![](travels/japonia/20260614_143001-600x600.jpg)
+![](travels/japonia/20260614_143218-600x600.jpg)
+![](travels/japonia/20260614_144451-600x600.jpg)
+![](travels/japonia/20260614_144732-600x600.jpg)
+![](travels/japonia/20260614_144745-600x600.jpg)
+![](travels/japonia/20260614_152935-600x600.jpg)
+![](travels/japonia/20260614_160117-600x600.jpg)
+![](travels/japonia/20260614_165908-600x600.jpg)
+![](travels/japonia/20260614_171020-600x600.jpg)
+![](travels/japonia/20260614_172405-600x600.jpg)
+![](travels/japonia/20260614_172434-600x600.jpg)
+![](travels/japonia/20260614_175253-600x600.jpg)
+![](travels/japonia/20260614_175258-600x600.jpg)
+![](travels/japonia/20260614_201143-600x600.jpg)
+\
+\
 Nara – to dzień świątyni z Wielkim Buddą i jednym z największych drewnianych budynków świata, przeplatający się z ogromem jelonków domagających się Twojej uwagi, a szczególnie jedzenia 🙂 i słynny Fushimi Inara Taisha – tysiące czerwonych bram tori.
-
-
+\
+\
+![](travels/japonia/20260615_101120-600x600.jpg)
+![](travels/japonia/20260615_101250-600x600.jpg)
+![](travels/japonia/20260615_101534-600x600.jpg)
+![](travels/japonia/20260615_101631-600x600.jpg)
+![](travels/japonia/20260615_101726-600x600.jpg)
+![](travels/japonia/20260615_101745-600x600.jpg)
+![](travels/japonia/20260615_101831-600x600.jpg)
+![](travels/japonia/20260615_102408-600x600.jpg)
+![Tōdai-ji Pawilon Wielkiego Buddy](travels/japonia/20260615_102936-600x600.jpg)
+![](travels/japonia/20260615_102838-600x600.jpg)
+![Kōmokuten](travels/japonia/20260615_104928-600x600.jpg)
+![Ponad 16 metrów](travels/japonia/20260615_105457-600x600.jpg)
+![](travels/japonia/20260615_105526-600x600.jpg)
+![](travels/japonia/20260615_111454-600x600.jpg)
+![](travels/japonia/20260615_113716-600x600.jpg)
+![](travels/japonia/20260615_113734-600x600.jpg)
+![](travels/japonia/20260615_120028-600x600.jpg)
+![](travels/japonia/20260615_120959-600x600.jpg)
+![Świątynia Kasuaga Taisha](travels/japonia/20260615_121143-600x600.jpg)
+![](travels/japonia/20260615_122240-600x600.jpg)
+![](travels/japonia/20260615_122431-600x600.jpg)
+![](travels/japonia/20260615_122816-600x600.jpg)
+![](travels/japonia/20260615_123047-600x600.jpg)
+![](travels/japonia/20260615_123536-600x600.jpg)
+![Japończycy – mistrzami plastikowego jedzenia na wystawach](travels/japonia/20260615_111834-600x600.jpg)
+![Ocet z borówek podawany schłodzony z wodą](travels/japonia/20260615_134825-600x600.jpg)
+![](travels/japonia/20260615_135501-600x600.jpg)
+![](travels/japonia/20260615_171327-600x600.jpg)
+![](travels/japonia/20260615_171739-600x600.jpg)
+![](travels/japonia/20260615_171749-600x600.jpg)
+![](travels/japonia/20260615_171858-600x600.jpg)
+![Wielki chram Fushimi-Inari ponad](travels/japonia/20260615_173656-600x600.jpg)
+![](travels/japonia/20260615_174204-600x600.jpg)
+![](travels/japonia/20260615_175053-600x600.jpg)
+\
+\
 KIOTO – piękna świątynia Czystej Wody z źródełkami i drewnianym tarasem wzniesionym bez użycia ani jednego gwoździa; jeden z największych dzwonów bonsho w Japonii w świątyni Chion-in oraz piękna świątynia Srebrna, która nigdy nie doczekała się pokrycia srebrem.
-
-
+\
+\
+![](travels/japonia/20260616_093009-600x600.jpg)
+![](travels/japonia/20260616_093656-600x600.jpg)
+![](travels/japonia/20260616_095524-600x600.jpg)
+![Kiyomizu-dera](travels/japonia/20260616_100408-600x600.jpg)
+![](travels/japonia/20260616_102445-600x600.jpg)
+![](travels/japonia/20260616_102742-600x600.jpg)
+![](travels/japonia/20260616_103123-600x600.jpg)
+![](travels/japonia/20260616_105223-600x600.jpg)
+![](travels/japonia/20260616_121136-600x600.jpg)
+![](travels/japonia/20260616_122027-600x600.jpg)
+![](travels/japonia/20260616_122334-600x600.jpg)
+![](travels/japonia/20260616_122706-600x600.jpg)
+![„Płacząca” wiśnia](travels/japonia/20260616_123539-600x600.jpg)
+![](travels/japonia/20260616_123548-600x600.jpg)
+![](travels/japonia/20260616_124558-600x600.jpg)
+![Dzwon bonsho](travels/japonia/20260616_133049-600x600.jpg)
+![](travels/japonia/20260616_134857-600x600.jpg)
+![](travels/japonia/20260616_150152-600x600.jpg)
+![](travels/japonia/20260616_150346-600x600.jpg)
+![](travels/japonia/20260616_150809-600x600.jpg)
+![](travels/japonia/20260616_153431-600x600.jpg)
+![](travels/japonia/20260616_153436-600x600.jpg)
+![](travels/japonia/20260616_153615-600x600.jpg)
+![](travels/japonia/20260616_154411-600x600.jpg)
+![](travels/japonia/20260616_160710-600x600.jpg)
+![](travels/japonia/20260616_161109-600x600.jpg)
+![Ginkaku-ji Świątynia Srebrenego Pailonu](travels/japonia/20260616_161118-600x600.jpg)
+![](travels/japonia/20260616_161141-600x600.jpg)
+![](travels/japonia/20260616_1612011-600x600.jpg)
+![](travels/japonia/20260616_161321-600x600.jpg)
+![](travels/japonia/20260616_161341-600x600.jpg)
+![](travels/japonia/20260616_161428-600x600.jpg)
+![](travels/japonia/20260616_161831-600x600.jpg)
+![Piklowane ogórki](travels/japonia/20260616_165649-600x600.jpg)
+![](travels/japonia/20260616_181526-600x600.jpg)
+![Wieczorny relaks nad rzeką](travels/japonia/20260616_183217-600x600.jpg)
+![](travels/japonia/20260616_183915-600x600.jpg)
+![](travels/japonia/20260616_185506-600x600.jpg)
+![](travels/japonia/20260616_190619-600x600.jpg)
+\
+\
 Coraz bliżej upragnionego przez Nas klasztoru Bukkoku-ji, dzisiaj dzień nad Morzem Japońskim, niesamowite miasteczko Ine oglądane również od strony morza, kąpiel i relaks na pisaku z małymi krabami 🙂
-
-
+\
+\
+![Światynia Soto Zen – Chigen-ji](travels/japonia/20260617_141208-600x600.jpg)
+![](travels/japonia/20260617_141115-600x600.jpg)
+![Taki słodziak 🙂](travels/japonia/20260617_143153-600x600.jpg)
+![](travels/japonia/20260617_150103-600x600.jpg)
+![Morze Japońskie](travels/japonia/20260617_122250-600x600.jpg)
+![](travels/japonia/20260617_122142-600x600.jpg)
+![](travels/japonia/20260617_115031-600x600.jpg)
+![](travels/japonia/20260617_115432-600x600.jpg)
+![](travels/japonia/20260617_120144-600x600.jpg)
+![](travels/japonia/20260617_120158-600x600.jpg)
+![](travels/japonia/20260617_120605-600x600.jpg)
+![Nasz nocleg nad morzem](travels/japonia/20260617_154310-600x600.jpg)
+![](travels/japonia/20260617_154319-600x600.jpg)
+![](travels/japonia/20260617_153744-600x600.jpg)
+\
+\
 Kolejne dni to nasze „mnisie” życie, wchodzimy do klasztoru Bukkoku-ji na ich zasadach funkcjonowania, tak samo śpimy, jemy, pracujemy, medytujemy 
-
-
+\
+\
+![](travels/japonia/20260618_053352-600x600.jpg)
+![](travels/japonia/20260619_142850-600x600.jpg)
+![](travels/japonia/20260619_142859-600x600.jpg)
+![](travels/japonia/20260619_142904-600x600.jpg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-01.48.33-600x600.jpeg)
+![](travels/japonia/20260619_142949-600x600.jpg)
+![](travels/japonia/20260619_143041-600x600.jpg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-01.53.32-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.32.46-14-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.32.46-4-600x600.jpeg)
+![Tutaj medytujemy](travels/japonia/WhatsApp-Image-2026-06-24-at-13.32.46-6-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.32.47-3-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.30-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.30-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.30-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-15-600x600.jpeg)
+![Tutaj jemy](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-16-600x600.jpeg)
+![Każdy ma swój zestaw miseczek](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-17-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-19-600x600.jpeg)
+![Sala do śpiwania sutr](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-20-600x600.jpeg)
+![Nasza sypialnia na kolejne noce w wybronym towarzystwie … zdjęcia obok ..](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-23-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-25-600x600.jpeg)
+![](travels/japonia/20260618_131811-600x600.jpg)
+![Daiun Sogaku Harada – bacznie spoglądał na mnie każdej nocy …](travels/japonia/WhatsApp-Image-2026-06-24-at-13.35.31-22-600x600.jpeg)
+\
+\
 Doświadczenia, które nie potrzebują słów … trochę smutno się robi, że trzeba już to miejsce opuścić, wielu z Nas ma nadzieję powrócić na dłużej … jedziemy niedaleko, żeby wcześnie rano móc wstać na ceremonię w świątyni Eihej-ji (taki Zenowski Watykan ;)) 
 
 PS Uchwycone okiem Gosi 🙂
-
-
+\
+\
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.09-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.09-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.09-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-11-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-12-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-13-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-15-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-16-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-17-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-18-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-19-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-20-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-3-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-5-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-6-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-7-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-8-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.31.10-9-600x600.jpeg)
+\
+\
 I dalej w drogę, czas pomału zatoczyć krąg … dzisiaj jeszcze skansen i rozkoszny onsen, a śpimy w ryokanie.
-
-
+\
+\
+![Skansen](travels/japonia/20260621_133149-600x600.jpg)
+![Niewielka różnica pomiędzy domek w którym spaliśmy, też palenisko na środku salonu i nawet rybka taka sama. Tradycja tutaj jest naprawdę mocno widoczna.](travels/japonia/20260621_133341-600x600.jpg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.28.21-600x600.jpeg)
+![](travels/japonia/20260621_133934-600x600.jpg)
+![](travels/japonia/20260621_133936-600x600.jpg)
+![](travels/japonia/20260621_133947-600x600.jpg)
+![](travels/japonia/20260621_134114-600x600.jpg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.28.20-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.28.20-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.28.20-600x600.jpeg)
+![](travels/japonia/20260621_134630-600x600.jpg)
+![](travels/japonia/20260621_134650-600x600.jpg)
+![](travels/japonia/20260621_135356-600x600.jpg)
+![](travels/japonia/20260621_194718-600x600.jpg)
+![](travels/japonia/20260621_195358-600x600.jpg)
+![](travels/japonia/20260621_195413-600x600.jpg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.22.26-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.22.26-600x600.jpeg)
+\
+\
 Poranek z niedźwiedziem 🙂 zamek Matsumoto – Zamek Czarnego Kruka i obłędnie przepiękna światynia w skale Nunobiki Kannon-do.
-
-
+\
+\
+![Hotelowe śniadanko](travels/japonia/WhatsApp-Image-2026-06-24-at-13.22.25-2-600x600.jpeg)
+![Poranny widok na ryokan](travels/japonia/20260622_064001-600x600.jpg)
+![A ja sama na szlaku…](travels/japonia/20260622_064547-600x600.jpg)
+![](travels/japonia/20260622_064924-600x600.jpg)
+![](travels/japonia/20260622_065007-600x600.jpg)
+![](travels/japonia/20260622_115922-600x600.jpg)
+![Zamek Matsumoto](travels/japonia/20260622_120412-600x600.jpg)
+![](travels/japonia/20260622_122559-600x600.jpg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.20.23-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.20.22-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.20.22-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.20.22-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.20.22-3-600x600.jpeg)
+![Nanubiki Kannon-do](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-7-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-3-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-6-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.41-8-600x600.jpeg)
+\
+\
 NIKKO – w świątyni uczestniczyliśmy w niesamowitym obrzędzie ognia, często w takich miejscach nagrywanie i zdjęcia są zabronione. To było jak taniec szamana, dźwięki i ogień, hipnotyzujące. W samym Nikko jedliśmy regionalną potrawę yuba tofu, to było coś przepysznego, pewnie dlatego nikt nie zrobił zdjęcia 🙂
-
-
+\
+\
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.12.02-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.12.02-4-600x600.jpeg)
+![Świątynia Rinno-ji](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-6-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.38-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.40-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.38-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-600x600.jpeg)
+![Nikko Tosho-gu](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.09-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.09-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-3-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-5-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-7-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.15.10-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.38-1-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.38-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.38-3-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.40-6-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.40-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.18.40-7-600x600.jpeg)
+\
+\
 Oku-Nikko – tutaj się oddzielamy od grupy. Część z Nas wraca już do domu, ja zostaję jeszcze kilka dni pobyć jeszcze w naturze w Narodowym Parku Nikko.
-
-
+\
+\
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-6-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-2-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-3-600x600.jpeg)
+![Widok z pokoju w hotelu](travels/japonia/WhatsApp-Image-2026-06-24-at-13.08.36-3-600x600.jpeg)
+![Jezioro Chuzenji](travels/japonia/WhatsApp-Image-2026-06-24-at-13.08.36-4-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.08.36-5-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.08.36-6-600x600.jpeg)
+![Wodospad Kegon](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-10-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-11-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-24-at-13.10.04-5-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-26-at-12.34.58-600x600.jpeg)
+![](travels/japonia/WhatsApp-Image-2026-06-26-at-12.34.59-600x600.jpeg)
+![](travels/japonia/20260624_143904-600x600.jpg)
+![](travels/japonia/20260624_175118-600x600.jpg)
+![](travels/japonia/20260624_175911-600x600.jpg)
+![](travels/japonia/20260625_103310-600x600.jpg)
+![Senjogahara Moor](travels/japonia/20260625_115301-600x600.jpg)
+![](travels/japonia/20260625_120025-600x600.jpg)
+![](travels/japonia/20260625_121227-600x600.jpg)
+![](travels/japonia/20260625_122650-600x600.jpg)
+![](travels/japonia/20260625_123002-600x600.jpg)
+![](travels/japonia/20260625_124044-600x600.jpg)
+![](travels/japonia/20260625_125146-600x600.jpg)
+![](travels/japonia/20260625_130627-600x600.jpg)
+![](travels/japonia/20260625_130845-600x600.jpg)
+![](travels/japonia/20260625_133454-600x600.jpg)
+![](travels/japonia/20260625_135140-600x600.jpg)
+![](travels/japonia/20260625_140526-600x600.jpg)
+![](travels/japonia/20260625_145532-600x600.jpg)
+![](travels/japonia/20260625_145637-600x600.jpg)
+![](travels/japonia/20260625_151129-600x600.jpg)
+![](travels/japonia/20260625_153048-600x600.jpg)
+![Ramen](travels/japonia/20260626_140713-600x600.jpg)
+![Małpki biegające po ulicach ucieszone owocami wiśni.](travels/japonia/20260626_173928-600x600.jpg)
+![](travels/japonia/20260627_091400-600x600.jpg)
+![I zjeżdzamy do miasta…](travels/japonia/20260627_094123-600x600.jpg)
+\
+\
 Koło się zatoczyło, wracamy do Tokio by na następny dzień polecieć do domu … Jeszcze jedno doświadczenie spania w kapsułowym hotelu, ostatnie onigiri, ostatnie zakupy i pora deszczowa … pada, pada a jednocześnie jest ciepło, ciut duszno, dla mnie przyjemnie. Jest niedziela ruch w Tokio mniejszy, ludzie uprawiają sporty, wychodzą do parków i trochę szaleństwa w sklepach.
 
 Te dni spędzone w Japonii były jak marzenie, którego nie zdążyłam sobie wymarzyć, otrzymałam o wiele więcej niż się spodziewałam i wracam odmieniona – ze spokojną głową i napełnionym sercem …
+\
+\
+![Super komfortowa droga Nikko-Tokio pociagiem x-space](travels/japonia/20260627_120715-600x600.jpg)
+![](travels/japonia/20260627_134737-600x600.jpg)
+![Kapsuła](travels/japonia/20260627_200251-600x600.jpg)
+![Sky tower nocą](travels/japonia/20260627_211251-600x600.jpg)
+![](travels/japonia/20260627_211415-600x600.jpg)
+![](travels/japonia/20260628_082730-600x600.jpg)
+![](travels/japonia/20260628_085318-600x600.jpg)
+![](travels/japonia/20260628_085327-600x600.jpg)
+![](travels/japonia/20260628_085331-600x600.jpg)
+![](travels/japonia/20260628_090535-600x600.jpg)
+![](travels/japonia/20260628_102738-600x600.jpg)
+![](travels/japonia/20260628_103010-600x600.jpg)
+![](travels/japonia/20260628_110108-600x600.jpg)
+![](travels/japonia/20260628_130721-—-kopia-600x600.jpg)
+![](travels/japonia/20260628_130846-600x600.jpg)
+![Ostatnia rybka i onigiri w 7eleven 😉](travels/japonia/20260628_132008-600x600.jpg)
+![](travels/japonia/20260628_134619-—-kopia-600x600.jpg)
+
+
+
+
+
