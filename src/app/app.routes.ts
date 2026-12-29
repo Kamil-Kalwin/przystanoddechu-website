@@ -44,5 +44,5 @@ export const routes: Routes = [
     { 
         path: 'opinie', 
         loadComponent: () => import('./pages/reviews/reviews.component').then(m => m.ReviewsPage)
-    },
+    }
 ];

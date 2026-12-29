@@ -17,6 +17,11 @@
         box-shadow: 
             4px 0 0 3px var(--color-teal),
             1px 0 0 1px inset var(--color-teal);
+
+        .card-control {
+            overflow-y: scroll;
+            height: calc(2lh + 20px);
+        }
     }
 }
 
@@ -25,9 +30,29 @@
     grid-template-columns: 1fr 1fr 1fr;
 
     &.event-cards .event-card {
+        gap: 0;
+
         box-shadow: 
             4px 0 0 3px var(--color-sage),
             1px 0 0 1px inset var(--color-sage);
+
+        .event-date {
+            font-size: 15px;
+            font-weight: bold;
+            color: var(--color-sage-dark);
+        }
+
+        .event-about {
+            margin-top: auto;
+            padding-top: 20px;
+        }
+
+        .card-header {
+            height: auto;
+            h3 {
+                font-weight: normal;
+            }
+        }
     }
 }
 
@@ -37,9 +62,17 @@
             4px 0 0 3px var(--color-terracotta),
             1px 0 0 1px inset var(--color-terracotta);
 
-        .card-control {
-            a {
-                width: 200px;
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: auto;
+            h3 {
+                font-weight: normal;
+            }
+
+            service-button {
+                width: 250px;
             }
         }
     }
@@ -59,8 +92,17 @@
         border-radius: 10px;
         gap: 40px;
 
-        h3 {
-            font-weight: bold;
+        .card-header {
+            height: 2lh;
+            h3 {
+                font-weight: bold;
+            }
+        }
+
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
         }
 
         p {
@@ -81,24 +123,7 @@
             margin-top: auto;
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 20px;
-
-            a {
-                cursor: pointer;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                background-color: var(--color-primary);
-                padding: 10px 20px;
-                border-radius: 10px;
-                color: var(--color-white);
-                text-decoration: none;
-                text-align: center;
-
-                &:last-of-type {
-                    background-color: var(--color-primary-dark);
-                }
-            }
+            gap: 15px;
         }   
     }
 }
@@ -128,13 +153,6 @@
             gap: 10px;
             a {
                 padding: 5px 10px;
-            }
-
-            &.last {
-                display: flex;
-                a {
-                    width: 100%;
-                }
             }
         }
     }

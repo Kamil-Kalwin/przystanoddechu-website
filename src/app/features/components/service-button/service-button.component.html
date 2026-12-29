@@ -1,0 +1,5 @@
+@if (mail()) {
+    <a class="service-button" [href]="mail()" [class]="buttonColorClass()" [class.reverse]="colorReverse()"><svg-icon size="30px" name="mail"></svg-icon> {{text()}}</a>
+} @else if (path()) {
+    <a class="service-button" [routerLink]="path()" [class]="buttonColorClass()" [class.reverse]="colorReverse()">{{text()}}</a>
+}

@@ -1,0 +1,108 @@
+{
+    "upcoming": [
+        {
+            "title": "Nazwa kursu",
+            "date": {
+                "text": "Tekst zamiast daty",
+                "startDate": "hh.mm dd.MM.yy",
+                "endDate": "hh.mm dd.MM.yy",
+                "place": "Miejsce"
+            },
+            "price": "Cena jako teskt",
+            "about": {
+                "text": "Nazwa przycisku po lewej",
+                "path": "/uslugi/8-tygodniowy-kurs-uwaznosci-mbct"
+            },
+            "registration": {
+                "text": "Zapisz się na kurs",
+                "mail": "mailto:przystanoddechu@gmail.com?subject=Zapis na kurs MBCT-L"
+            },
+            "disabled": true
+        },
+        {
+            "title": "8-tygodniowy kurs uważnosći MBCT-L",
+            "date": {
+                "text": "Ruszyły zapisy do nowej grupy LUTY 2027"
+            },
+            "price": "1300 zł",
+            "about": {
+                "text": "Poznaj kurs MBCT/MBCT-L",
+                "path": "/uslugi/8-tygodniowy-kurs-uwaznosci-mbct"
+            },
+            "registration": {
+                "text": "Zapisz się na kurs",
+                "mail": "mailto:przystanoddechu@gmail.com?subject=Zapis na kurs MBCT-L"
+            }
+        },
+        {
+            "title": "Medytuję i maluję",
+            "date": {
+                "startDate": "17.30 12.01.2027",
+                "endDate": "19.00 12.01.2027",
+                "place": "Elbląg"
+            },
+            "price": "150 zł (w tym niezbędne materiały)",
+            "about": {
+                "text": "Poznaj medytuje i maluje",
+                "path": "/uslugi/medytuje-i-maluje"
+            },
+            "registration": {
+                "text": "Zapisz się na kurs",
+                "mail": "mailto:przystanoddechu@gmail.com?subject=Zapis na kurs Medytuje i Maluje"
+            }
+        },
+        {
+            "title": "uWażne Wyjazdy - Wiosenna Kobieta",
+            "date": {
+                "startDate": "19.03.2027",
+                "endDate": "21.03.2027",
+                "place": "Leleszki"
+            },
+            "price": "1300zł",
+            "about": {
+                "text": "Zobacz poprzednie wyjazdy",
+                "path": "/podroze"
+            },
+            "registration": {
+                "text": "Zapisz się na wyjazd",
+                "mail": "mailto:przystanoddechu@gmail.com?subject=Zapis na wyjazd Wiosenna Kobieta"
+            }
+        }
+    ],
+    "regular": [
+        {
+            "title": "Joga Yin",
+            "date": {
+                "day": 3,
+                "start": "16.00",
+                "end": "17.00"
+            },
+            "about": "Spokojna praktyka sprzyjająca rozluźnieniu, zwiększeniu mobilności i głębszemu kontaktowi z ciałem.",
+            "path": "/uslugi/joga-yin"
+        },
+        {
+            "title": "Spontaniczne po-ruszenie",
+            "date": {
+                "day": 5,
+                "start": "19.30",
+                "end": "20.30"
+            },
+            "about": "Swobodny ruch przy muzyce, z przestrzenią na podążanie potrzebami ciała i własnym rytmem.",
+            "path": "/uslugi/spontaniczne-po-ruszenie"
+        },
+        {
+            "title": "Medytacja i oddech",
+            "date": {
+                "day": 7,
+                "start": "18.00",
+                "end": "19.00"
+            },
+            "about": "Praktyka medytacji, uważności i świadomego oddechu - przestrzeń na zatrzymanie i kontakt ze sobą.",
+            "path": "/uslugi/medytacje"
+        }
+    ],
+    "regular_about": {
+        "single_price": "50zł",
+        "pass_price": "150zł"
+    }
+}

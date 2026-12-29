@@ -1,16 +1,16 @@
 import { Component, inject, signal } from "@angular/core";
-import { ActivatedRoute, RouterLink } from "@angular/router";
+import { ActivatedRoute } from "@angular/router";
 import { ServiceConfig } from "@core/config/services";
+import { ArticelComponent } from "@features/article/article.component";
+import { ServiceButtonComponent } from "@features/components/service-button/service-button.component";
 import { ConfigService } from "@features/services/config.service";
 import { MarkdownParser, ParsedMarkdown } from "@features/services/markdown-parser.service";
-import { SvgIconComponent } from "@features/svg-icon/svg-icon.component";
-import { ArticelComponent } from "@features/article/article.component";
 
 @Component({
     selector: 'page-service',
     templateUrl: 'service.component.html',
     styleUrl: 'service.component.scss',
-    imports: [RouterLink, SvgIconComponent, ArticelComponent]
+    imports: [ArticelComponent, ServiceButtonComponent]
 })
 export class ServicePage {
     private configService = inject(ConfigService);

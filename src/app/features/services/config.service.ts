@@ -1,5 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable, signal } from '@angular/core';
+import { EventsConfig } from '@core/config/events';
 import { GalleryImageConfig } from '@core/config/gallery';
 import { LibraryConfig } from '@core/config/library';
 import { ServiceTypeConfig } from '@core/config/services';
@@ -17,6 +18,7 @@ export class ConfigService {
     travels = signal<TravelConfig[]>([]);
     library = signal<LibraryConfig[]>([]);
     gallery = signal<GalleryImageConfig[]>([]);
+    events = signal<EventsConfig | null>(null)
 
     loadConfigs(): Observable<void> {
         if (this.loaded()) return of();
@@ -25,7 +27,8 @@ export class ConfigService {
             services: this.getServicesConfig(),
             travels: this.getTravelsConfig(),
             library: this.getLibraryConfig(),
-            gallery: this.getGalleryConfig()
+            gallery: this.getGalleryConfig(),
+            events: this.getEventsConfig()
         })
         .pipe(
             tap(configs => {
@@ -33,6 +36,7 @@ export class ConfigService {
                 this.travels.set(configs.travels);
                 this.library.set(configs.library.sort((a, b) => (a.date < b.date) ? 1 : -1));
                 this.gallery.set(configs.gallery);
+                this.events.set(configs.events);
                 this.loaded.set(true);
             }),
             map(() => undefined)
@@ -53,6 +57,10 @@ export class ConfigService {
 
     getGalleryConfig(): Observable<GalleryImageConfig[]> {
         return this.http.get<GalleryImageConfig[]>(`assets/config/_config_gallery.json`);
+    }
+
+    getEventsConfig(): Observable<EventsConfig> {
+        return this.http.get<EventsConfig>(`assets/config/_config_events.json`);
     }
 
     getMDFile(path: string): Observable<string> {

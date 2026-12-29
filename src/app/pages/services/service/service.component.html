@@ -10,11 +10,7 @@
 
         @if (currentService()?.button) {
             @let serviceButton = currentService()?.button;
-            @if (serviceButton?.mail) {
-                <a class="service-button" [href]="serviceButton?.mail"><svg-icon size="30px" name="mail"></svg-icon> {{serviceButton?.text}}</a>
-            } @else if (serviceButton?.path) {
-                <a class="service-button" [routerLink]="serviceButton?.path">{{serviceButton?.text}}</a>
-            }
+            <service-button [mail]="serviceButton?.mail" [text]="serviceButton?.text" [path]="serviceButton?.path"></service-button>
         }
     </div>
 </div>
