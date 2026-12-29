@@ -67,6 +67,23 @@
                 "text": "Zapisz się na wyjazd",
                 "mail": "mailto:przystanoddechu@gmail.com?subject=Zapis na wyjazd Wiosenna Kobieta"
             }
+        },
+        {
+            "title": "uWażne Wyjazdy - CISZA (łagodne odosobnienie medytacyjne)",
+            "date": {
+                "startDate": "22.01.2027",
+                "endDate": "24.01.2027",
+                "place": "Zakątek Szczęscia"
+            },
+            "price": "1200zł",
+            "about": {
+                "text": "Zobacz poprzednie wyjazdy",
+                "path": "/podroze"
+            },
+            "registration": {
+                "text": "Zapisz się na wyjazd",
+                "mail": "mailto:przystanoddechu@gmail.com?subject=Zapis na wyjazd CISZA"
+            }
         }
     ],
     "regular": [
